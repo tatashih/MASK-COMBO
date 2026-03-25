@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如新｜童顏水光面膜組合 產品介紹</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #faf7f2;
+    --warm-white: #fff9f4;
+    --deep-navy: #1a2340;
+    --soft-navy: #2e3f6e;
+    --gold: #c4964a;
+    --gold-light: #e8c98a;
+    --sage: #8aab94;
+    --sage-light: #c8dece;
+    --dusty-rose: #d4a5a0;
+    --text-dark: #1c1c1c;
+    --text-mid: #4a4a4a;
+    --text-light: #7a7a7a;
+    --border: rgba(196,150,74,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.8;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--deep-navy) 0%, var(--soft-navy) 60%, #3d5a8a 100%);
+    color: white;
+    padding: 80px 40px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(196,150,74,0.18) 0%, transparent 70%);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(138,171,148,0.15) 0%, transparent 70%);
+  }
+  .brand-tag {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    border: 1px solid rgba(196,150,74,0.4);
+    padding: 6px 20px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 16px;
+  }
+  .hero h1 span { color: var(--gold-light); }
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.75);
+    max-width: 500px;
+    margin: 0 auto 32px;
+  }
+  .hero-badges {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.9);
+    backdrop-filter: blur(4px);
+  }
+
+  /* ── SECTION WRAPPER ── */
+  .section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px;
+  }
+  .section-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(22px, 4vw, 34px);
+    font-weight: 700;
+    color: var(--deep-navy);
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+  .gold-line {
+    width: 48px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    margin-bottom: 28px;
+    border-radius: 2px;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  /* ── COMBO SECTION ── */
+  .combo-card {
+    background: linear-gradient(135deg, var(--deep-navy) 0%, #2a3c6a 100%);
+    border-radius: 24px;
+    padding: 48px 40px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 40px;
+  }
+  .combo-card::before {
+    content: '✦';
+    position: absolute;
+    top: 20px; right: 30px;
+    font-size: 80px;
+    opacity: 0.05;
+    color: var(--gold);
+  }
+  .combo-title-en {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+  }
+  .combo-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .combo-subtitle { color: rgba(255,255,255,0.7); font-size: 15px; margin-bottom: 28px; }
+  .combo-body { font-size: 15px; line-height: 2; color: rgba(255,255,255,0.88); margin-bottom: 28px; }
+  .combo-highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 8px;
+  }
+  .combo-highlight-item {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(196,150,74,0.3);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .combo-highlight-item .icon { font-size: 22px; margin-bottom: 8px; display: block; }
+  .combo-highlight-item .label { font-size: 13px; color: var(--gold-light); font-weight: 600; margin-bottom: 4px; }
+  .combo-highlight-item .desc { font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+  .how-to-use-box {
+    background: rgba(138,171,148,0.12);
+    border-left: 3px solid var(--sage);
+    border-radius: 0 12px 12px 0;
+    padding: 20px 24px;
+    margin-top: 24px;
+  }
+  .how-to-use-box .how-title { font-weight: 700; color: var(--sage); font-size: 14px; margin-bottom: 10px; letter-spacing: 1px; }
+  .how-to-use-box p { font-size: 14px; color: rgba(255,255,255,0.82); line-height: 1.9; }
+
+  /* ── PRODUCT CARDS ── */
+  .products-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .product-card {
+    background: var(--warm-white);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(196,150,74,0.15);
+    box-shadow: 0 4px 32px rgba(26,35,64,0.07);
+  }
+  .product-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .product-header.blue { background: linear-gradient(135deg, #1e3a8a10, #3b5bdb08); }
+  .product-header.green { background: linear-gradient(135deg, #16653210, #8aab9408); }
+  .product-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    font-weight: 400;
+    color: rgba(26,35,64,0.06);
+    position: absolute;
+    top: 10px; right: 24px;
+    line-height: 1;
+  }
+  .product-tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .product-tag.blue { background: #dbeafe; color: #1e40af; }
+  .product-tag.green { background: #d1fae5; color: #065f46; }
+  .product-name {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 700;
+    color: var(--deep-navy);
+    margin-bottom: 4px;
+    line-height: 1.4;
+  }
+  .product-name-en { font-size: 13px; color: var(--text-light); letter-spacing: 1px; margin-bottom: 14px; font-family: 'Playfair Display', serif; font-style: italic; }
+  .product-intro { font-size: 15px; color: var(--text-mid); line-height: 1.9; }
+
+  .product-body { padding: 32px 40px; }
+
+  .info-block { margin-bottom: 28px; }
+  .info-block-title {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .info-block-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .ingredient-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chip {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 13px;
+    color: var(--text-mid);
+  }
+  .chip.highlight { background: linear-gradient(135deg, #fef3c7, #fde68a30); border-color: var(--gold-light); color: #92400e; font-weight: 600; }
+
+  .benefit-list { list-style: none; }
+  .benefit-list li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 10px 0;
+    font-size: 15px;
+    color: var(--text-mid);
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+  }
+  .benefit-list li:last-child { border-bottom: none; }
+  .benefit-list li .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+    margin-top: 8px;
+  }
+
+  .target-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+  }
+  .target-item {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 13px;
+    color: var(--text-mid);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .target-item .ti { font-size: 18px; }
+
+  .multiuse-box {
+    background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+    border: 1px solid #bbf7d0;
+    border-radius: 16px;
+    padding: 20px 24px;
+  }
+  .multiuse-box .mu-title { font-weight: 700; color: #065f46; font-size: 14px; margin-bottom: 14px; letter-spacing: 1px; }
+  .multiuse-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .mu-tag {
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 13px;
+    color: #047857;
+    font-weight: 500;
+  }
+
+  /* ── FOOTER ── */
+  .footer-note {
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 13px;
+    color: var(--text-light);
+    border-top: 1px solid var(--border);
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .footer-note strong { color: var(--gold); }
+
+  @media (max-width: 600px) {
+    .combo-card { padding: 32px 24px; }
+    .product-header, .product-body { padding: 28px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<div class="hero">
+  <div class="brand-tag">Nu Skin × Nutricentials</div>
+  <h1>如新<span>童顏水光面膜</span>組合<br>打造嬰兒肌的秘密武器</h1>
+  <p class="hero-sub">兩款明星單品，1:1 黃金比例混合，敷出水光嫩肌</p>
+  <div class="hero-badges">
+    <span class="badge">✦ 連敷 7 天見效</span>
+    <span class="badge">✦ 修復角質屏障</span>
+    <span class="badge">✦ 媲美水光針</span>
+    <span class="badge">✦ 皮膚科測試</span>
+  </div>
+</div>
+
+<!-- ══ COMBO SECTION ══ -->
+<div class="section">
+  <div class="section-label">組合介紹</div>
+  <div class="section-title">🌟 童顏水光面膜組合</div>
+  <div class="gold-line"></div>
+
+  <div class="combo-card">
+    <div class="combo-title-en">THE GLASS SKIN MASK COMBO</div>
+    <div class="combo-title">潤澤修護面膜 × 蘆薈潤膚膠</div>
+    <div class="combo-subtitle">薈萃善秀潤澤面膜 + 蘆薈皮膚調理膠 ｜ 1:1 黃金黃金比例</div>
+
+    <div class="combo-body">
+      你是否嚮往那種嬰兒般水潤彈嫩的素顏肌？這個組合正是許多美肌達人的秘密！將如新兩款頂級護膚品——<strong>薈萃善秀潤澤面膜</strong>與<strong>蘆薈皮膚調理膠</strong>以 1:1 比例混合，均勻塗抹全臉，靜置 30 分鐘，洗去後彷彿打了一針水光針，肌膚即時呈現玻璃感水光光澤！
+      <br><br>
+      堅持連續敷 7 天，角質層深度修復，肌膚屏障全面提升，保濕補水、鎖水修復一步到位。兩款產品協同作用，補水力 × 修復力雙重疊加，讓肌膚由內而外煥發健康光彩。
+    </div>
+
+    <div class="combo-highlights">
+      <div class="combo-highlight-item">
+        <span class="icon">💧</span>
+        <div class="label">深層補水鎖水</div>
+        <div class="desc">雙重保濕成分協同作用，讓水分長效留在肌膚內</div>
+      </div>
+      <div class="combo-highlight-item">
+        <span class="icon">🛡️</span>
+        <div class="label">修復角質屏障</div>
+        <div class="desc">舒緩敏感紅腫，重建健康肌膚防護層</div>
+      </div>
+      <div class="combo-highlight-item">
+        <span class="icon">✨</span>
+        <div class="label">水光玻璃肌</div>
+        <div class="desc">7 天連敷後，素顏肌如打了水光針般透亮</div>
+      </div>
+      <div class="combo-highlight-item">
+        <span class="icon">🌿</span>
+        <div class="label">植物天然配方</div>
+        <div class="desc">自適應植物萃取 + 蘆薈，溫和不刺激</div>
+      </div>
+    </div>
+
+    <div class="how-to-use-box">
+      <div class="how-title">📋 使用方法</div>
+      <p>清潔臉部後，取適量<strong>潤澤面膜</strong>與<strong>蘆薈調理膠</strong>以 1:1 比例混合均勻 → 厚敷全臉（可包含頸部）→ 靜置 30 分鐘 → 以清水洗淨 → 後續正常護膚程序。<br>建議連續使用 7 天，效果更顯著！</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ══ PRODUCT 1 ══ -->
+<div class="section">
+  <div class="section-label">單品介紹 01</div>
+  <div class="section-title">薈萃善秀潤澤面膜</div>
+  <div class="gold-line"></div>
+
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-header blue">
+        <div class="product-num">01</div>
+        <div class="product-tag blue">Nutricentials × Bioadaptive</div>
+        <div class="product-name">薈萃善秀潤澤修護面膜</div>
+        <div class="product-name-en">Spa Day Creamy Hydrating Masque</div>
+        <p class="product-intro">
+          一管濃縮版 SPA 療程！融合仙人掌萃取、松果萃取與植物「鎖水磁石」Saccharide Isomerate，打造媲美高端美容院的深層補水體驗。自適應植物複合配方更讓肌膚學會對抗外在環境壓力，每次使用都是對肌膚的一次深度充電。
+        </p>
+      </div>
+      <div class="product-body">
+
+        <div class="info-block">
+          <div class="info-block-title">核心成分</div>
+          <div class="ingredient-chips">
+            <span class="chip highlight">Saccharide Isomerate 鎖水磁石</span>
+            <span class="chip highlight">仙人掌萃取</span>
+            <span class="chip highlight">松果萃取</span>
+            <span class="chip">自適應植物複合配方</span>
+            <span class="chip">紅景天</span>
+            <span class="chip">西伯利亞人參</span>
+            <span class="chip">白樺茸（Chaga）</span>
+            <span class="chip">復活草</span>
+            <span class="chip">甘油</span>
+            <span class="chip">多重皮膚柔化調理劑</span>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">主要功效</div>
+          <ul class="benefit-list">
+            <li><span class="dot"></span><span><strong>急救補水：</strong>Saccharide Isomerate 如磁鐵般牢牢抓住水分子，讓補進去的水分鎖在角質層中，告別乾燥脫皮</span></li>
+            <li><span class="dot"></span><span><strong>持久保濕：</strong>多重柔化皮膚調理成分，像磁鐵般將水分牢牢鎖在肌膚中，長效維持水潤感</span></li>
+            <li><span class="dot"></span><span><strong>環境壓力防護：</strong>自適應植物複合配方（適應原植物萃取）幫助肌膚適應熬夜、污染、藍光等日常環境挑戰</span></li>
+            <li><span class="dot"></span><span><strong>提亮膚色：</strong>使用後肌膚呈現自然水光光澤感，膚色均勻明亮，底妝服帖度大幅提升</span></li>
+            <li><span class="dot"></span><span><strong>混入粉底液：</strong>可少量混入粉底液中使用，讓底妝更服貼、更有光澤感，延長持妝時間</span></li>
+          </ul>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">適合族群</div>
+          <div class="target-grid">
+            <div class="target-item"><span class="ti">💦</span>乾燥缺水肌</div>
+            <div class="target-item"><span class="ti">🌅</span>熬夜暗沉疲憊肌</div>
+            <div class="target-item"><span class="ti">🌸</span>敏感脆弱肌</div>
+            <div class="target-item"><span class="ti">☀️</span>換季不穩定肌</div>
+            <div class="target-item"><span class="ti">💄</span>妝前急救族</div>
+            <div class="target-item"><span class="ti">✈️</span>旅行/出差族</div>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">使用亮點</div>
+          <ul class="benefit-list">
+            <li><span class="dot"></span><span>質地溫潤絲滑，敷感舒適無刺激，適合每日使用</span></li>
+            <li><span class="dot"></span><span>乾燥急救時可天天使用，一般保養建議每週 2-3 次</span></li>
+            <li><span class="dot"></span><span>成分天然安心，不含擔憂成分，孕婦可諮詢使用</span></li>
+            <li><span class="dot"></span><span>環保包裝含 35% 再生塑料，兼顧美膚與地球永續</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ══ PRODUCT 2 ══ -->
+<div class="section">
+  <div class="section-label">單品介紹 02</div>
+  <div class="section-title">蘆薈皮膚調理膠</div>
+  <div class="gold-line"></div>
+
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-header green">
+        <div class="product-num">02</div>
+        <div class="product-tag green">Nu Skin × Enhancer</div>
+        <div class="product-name">蘆薈皮膚調理膠</div>
+        <div class="product-name-en">Enhancer Skin Conditioning Gel</div>
+        <p class="product-intro">
+          如新最受歡迎的多功能護膚神器！以天然蘆薈為核心，融合玻尿酸、泛醇（Pro-B 維生素）、尿刊酸鈉等多重保濕舒緩成分。質地輕盈透亮、無油膩感，接觸肌膚即帶來沁涼舒緩感受，適合全身任何部位使用，是一瓶從頭到腳都用得到的萬用救急神器。
+        </p>
+      </div>
+      <div class="product-body">
+
+        <div class="info-block">
+          <div class="info-block-title">核心成分</div>
+          <div class="ingredient-chips">
+            <span class="chip highlight">蘆薈葉汁（Aloe Barbadensis）</span>
+            <span class="chip highlight">透明質酸鈉（玻尿酸）</span>
+            <span class="chip highlight">泛醇（Pro-B 維生素）</span>
+            <span class="chip">尿刊酸鈉（NaPCA）</span>
+            <span class="chip">尿囊素（Allantoin）</span>
+            <span class="chip">沒藥醇（Bisabolol）</span>
+            <span class="chip">甘油</span>
+            <span class="chip">墨角藻萃取</span>
+            <span class="chip">苦楝葉萃取</span>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">主要功效</div>
+          <ul class="benefit-list">
+            <li><span class="dot"></span><span><strong>舒緩消炎：</strong>天然蘆薈搭配沒藥醇（洋甘菊活性成分），快速鎮靜紅腫熱痛，對曬傷、蚊蟲叮咬、過敏反應有出色緩解效果</span></li>
+            <li><span class="dot"></span><span><strong>保濕補水：</strong>玻尿酸 + 泛醇 + 甘油三重保濕因子，由表皮到真皮層全面補充水分，防止經皮水分散失</span></li>
+            <li><span class="dot"></span><span><strong>修復再生：</strong>尿囊素促進細胞更新代謝，協助受損皮膚加速修復，讓曬後、術後肌膚快速恢復平穩</span></li>
+            <li><span class="dot"></span><span><strong>降溫鎮靜：</strong>接觸肌膚帶來清涼沁感，有效舒緩日曬後燥熱、撞傷、蟲咬後的不適灼熱感</span></li>
+            <li><span class="dot"></span><span><strong>止癢消腫：</strong>多重消炎舒緩成分協同作用，對蚊蟲叮咬後的紅腫癢痛有奇效，老少皆宜</span></li>
+          </ul>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">超強多元用途</div>
+          <div class="multiuse-box">
+            <div class="mu-title">🌿 一瓶搞定，全身適用</div>
+            <div class="multiuse-tags">
+              <span class="mu-tag">💧 精華液</span>
+              <span class="mu-tag">🌙 晚安凍膜</span>
+              <span class="mu-tag">🎭 單獨面膜</span>
+              <span class="mu-tag">☀️ 曬後修復</span>
+              <span class="mu-tag">🦟 蚊蟲叮咬急救</span>
+              <span class="mu-tag">🔥 燙傷燒傷緩解</span>
+              <span class="mu-tag">🪒 刮鬍前後潤膚</span>
+              <span class="mu-tag">🦵 手腳腿部潤膚</span>
+              <span class="mu-tag">❄️ 敏感泛紅急救</span>
+              <span class="mu-tag">💆 頭皮舒緩</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">適合族群</div>
+          <div class="target-grid">
+            <div class="target-item"><span class="ti">🌞</span>熱愛戶外曬後族</div>
+            <div class="target-item"><span class="ti">😮‍💨</span>敏感乾燥問題肌</div>
+            <div class="target-item"><span class="ti">🏋️</span>運動後肌膚修護</div>
+            <div class="target-item"><span class="ti">🍼</span>全家老少適用</div>
+            <div class="target-item"><span class="ti">✈️</span>旅行隨身必備</span></div>
+            <div class="target-item"><span class="ti">🌙</span>熬夜暗沉修護</div>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-block-title">使用亮點</div>
+          <ul class="benefit-list">
+            <li><span class="dot"></span><span>皮膚科過敏測試，溫和適用各膚質，敏感肌安心使用</span></li>
+            <li><span class="dot"></span><span>輕盈不黏膩的水凝膠質地，夏天使用特別清爽舒適</span></li>
+            <li><span class="dot"></span><span>可頻繁使用，隨時隨地塗抹面部、四肢，按需使用無上限</span></li>
+            <li><span class="dot"></span><span>清新自然香氣，使用過程帶來愉悅芳香體驗</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<div class="footer-note">
+  <strong>Nu Skin × Nutricentials</strong> | 薈萃善秀潤澤面膜 + 蘆薈皮膚調理膠<br>
+  兩款單品各自獨立使用效果出色，混合使用更是加乘放大，打造獨一無二的水光童顏肌。<br>
+  如有肌膚狀況疑問，建議先進行局部肌膚測試再大面積使用。
+</div>
+
+</body>
+</html>
